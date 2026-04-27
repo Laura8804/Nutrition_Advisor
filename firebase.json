@@ -1,0 +1,31 @@
+{
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "functions": {
+    "source": "functions"
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "nutrition-advisor-329aa",
+          "appId": "1:786273817609:android:75972a48cb01b02aa014d8",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "nutrition-advisor-329aa",
+          "configurations": {
+            "android": "1:786273817609:android:75972a48cb01b02aa014d8",
+            "ios": "1:786273817609:ios:a65693403849d4c5a014d8",
+            "macos": "1:786273817609:ios:a65693403849d4c5a014d8",
+            "web": "1:786273817609:web:0ff91e45b6c4f4b7a014d8",
+            "windows": "1:786273817609:web:c57b2cfa1697619aa014d8"
+          }
+        }
+      }
+    }
+  }
+}

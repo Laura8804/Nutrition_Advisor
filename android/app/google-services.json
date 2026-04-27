@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "786273817609",
+    "project_id": "nutrition-advisor-329aa",
+    "storage_bucket": "nutrition-advisor-329aa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:786273817609:android:75972a48cb01b02aa014d8",
+        "android_client_info": {
+          "package_name": "com.example.nutrition_advisor"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCxAw-yMu30LkRftXhcY5ThPMycioD90b8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,51 @@
+[
+  {
+    "name": "matooke",
+    "calories": 120,
+    "carbohydrates": 25,
+    "protein": 2,
+    "fat": 0.5
+  },
+  {
+    "name": "posho",
+    "calories": 150,
+    "carbohydrates": 30,
+    "protein": 3,
+    "fat": 1
+  },
+  {
+    "name": "beans",
+    "calories": 230,
+    "carbohydrates": 40,
+    "protein": 8,
+    "fat": 3
+  },
+  {
+    "name": "rice",
+    "calories": 200,
+    "carbohydrates": 45,
+    "protein": 4,
+    "fat": 2
+  },
+  {
+    "name": "groundnuts",
+    "calories": 560,
+    "carbohydrates": 30,
+    "protein": 20,
+    "fat": 45
+  },
+  {
+    "name": "vegetables",
+    "calories": 45,
+    "carbohydrates": 8,
+    "protein": 2,
+    "fat": 0.4
+  },
+  {
+    "name": "kale",
+    "calories": 30,
+    "carbohydrates": 5,
+    "protein": 2.5,
+    "fat": 0.2
+  }
+]
